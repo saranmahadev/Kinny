@@ -6,8 +6,8 @@ See [research.md](research.md) for the market analysis behind this.
 
 **Kinny remembers the people in your life. It works offline, the data is yours, and adding to it takes seconds.**
 
-For people who care about family, friends and colleagues and keep forgetting details.
-It is not a sales CRM: no pipelines, no deals.
+For managing personal and professional relationships: family, friends, colleagues, clients and contacts.
+It is not a sales CRM: no sales pipeline or deal forecasting.
 
 ## Principles
 
@@ -20,38 +20,7 @@ It is not a sales CRM: no pipelines, no deals.
 
 ## Features
 
-Phase 1 is the first usable release. Phases 2 and 3 complete the set.
-
-| Area | Feature | Phase |
-|---|---|---|
-| People | Add, edit, archive, delete, search | 1 |
-| People | Profile: names, nicknames, photo, contact methods, addresses, custom fields | 1 |
-| People | Tags and circles (family, close, work), each with a contact rhythm | 1 |
-| People | Import from phone contacts, vCard, CSV; duplicate merge with undo | 1 |
-| People | Relationships between people, households, family tree | 2 |
-| People | Pets, preferences, sizes, allergies, how you met | 2 |
-| Memory | Notes and interaction timeline | 1 |
-| Memory | Important dates with reminders, including custom recurring ones | 1 |
-| Memory | Quick capture: share sheet, home screen widget | 1 |
-| Memory | Voice capture that drafts notes, dates and follow-ups | 2 |
-| Memory | Promises, gift ideas and history, money and items lent | 2 |
-| Staying in touch | Reminders per person or circle, snooze, pause | 1 |
-| Staying in touch | "Today" screen: dates, due follow-ups, who to reach out to | 1 |
-| Staying in touch | One-tap call, message or email | 1 |
-| Staying in touch | Brief before a meeting or call | 2 |
-| Staying in touch | Sensitive periods (bereavement, illness) that change prompts | 2 |
-| Connect | Calendar sync to log meetings | 2 |
-| Connect | LinkedIn: import the user's own data export file | 2 |
-| Connect | Business card and QR scan | 2 |
-| Connect | Gmail and Outlook, processed on the device; WhatsApp chat export import | 3 |
-| Connect | CardDAV two-way sync; public API and MCP server | 3 |
-| AI (opt-in) | Ask: "who do I know in Berlin who likes climbing?" | 2 |
-| AI (opt-in) | On-device model where possible, or the user's own API key | 2 |
-| Trust | App lock, hidden sensitive notes, full export, delete everything | 1 |
-| Trust | Encrypted sync and backup, multiple devices | 2 |
-| Platforms | Android and iOS | 1 |
-| Platforms | Web and desktop | 3 |
-| Sharing | Shared household space, with private notes kept private | 3 |
+See the full list in [features.md](features.md).
 
 ## Why it would be better
 
@@ -68,8 +37,8 @@ because they process data on their servers and Kinny chooses not to.
 
 ## Architecture
 
-- **App:** React Native (Expo) with TypeScript, one codebase for Android and iOS, with native modules for widgets and contacts.
-- **Storage:** SQLite with SQLCipher encryption and full-text search. The key sits in the device keystore.
+- **App:** Flutter (Dart), mobile first for Android and iOS. Platform channels or plugins for widgets, share menu and contacts.
+- **Storage:** SQLite through Drift, encrypted, with full-text search. The key sits in the device keystore.
 - **Sync (phase 2):** encrypted change log with per-field merge. The server stores only ciphertext.
 - **AI:** one provider interface (on-device or user key). The app works fully with AI off. With a cloud key, show what will be sent first.
 - **Integrations:** adapters that emit *suggestions* into a review inbox, never direct writes.
@@ -115,9 +84,8 @@ and bundled AI, priced below Dex's $12/month (for example $4 to $6, to be tested
 | Sensitive data about others | Data minimisation, sensitivity flags, legal review before hosted launch |
 | Small paying market (several apps have closed) | Keep running costs near zero |
 
-## Decisions needed
+## Decisions
 
-1. Personal use only, or also freelancers and small teams?
-2. Is phone-first right, or is web needed in phase 1?
-3. Open source and local-first, or a hosted product with more automation?
-4. Is React Native acceptable, or is another stack preferred?
+Made: personal and professional use; Flutter; mobile first.
+
+Still open: open source and local-first (assumed here), or a hosted product with more automation?
