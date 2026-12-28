@@ -12,11 +12,12 @@ It is not a sales CRM: no sales pipeline or deal forecasting.
 ## Principles
 
 1. **Local-first.** The full database lives on the device, encrypted. Sync is optional and end-to-end encrypted.
-2. **Capture in under 10 seconds.** Voice or one line of text, filed automatically.
-3. **Suggest, never silently write.** Every automatic or AI change waits for a tap, and shows its source.
+2. **Capture in under 10 seconds.** Voice note or one line of text, attached to a person.
+3. **Never silently write.** Imported or synced changes wait for your approval.
 4. **Context over nagging.** A reminder says why and what to talk about. No streaks, no scores that shame.
 5. **Never held hostage.** Export to vCard, CSV, JSON and Markdown, always free.
 6. **Only official integrations.** No scraping, no unofficial messaging gateways.
+7. **No AI and no analytics features.**
 
 ## Features
 
@@ -26,8 +27,8 @@ See the full list in [features.md](features.md).
 
 | Gap in the market | Kinny's answer |
 |---|---|
-| Automation or privacy | Automation runs on the device; nothing is uploaded readable |
-| Manual data entry | Voice and share-sheet capture, confirmed with a tap |
+| Automation or privacy | Imports and matching run on the device; nothing is uploaded readable |
+| Manual data entry | Voice notes, share menu and widget capture |
 | Networking bias | Households, gifts, promises and sensitive periods are core |
 | Empty reminders | Each reminder carries the last conversation and open promises |
 | Apps shutting down | Works fully offline; open formats; open source |
@@ -40,8 +41,7 @@ because they process data on their servers and Kinny chooses not to.
 - **App:** Flutter (Dart), mobile first for Android and iOS. Platform channels or plugins for widgets, share menu and contacts.
 - **Storage:** SQLite through Drift, encrypted, with full-text search. The key sits in the device keystore.
 - **Sync (phase 2):** encrypted change log with per-field merge. The server stores only ciphertext.
-- **AI:** one provider interface (on-device or user key). The app works fully with AI off. With a cloud key, show what will be sent first.
-- **Integrations:** adapters that emit *suggestions* into a review inbox, never direct writes.
+- **Integrations:** adapters put incoming items into a review inbox, never direct writes.
 
 ### Core data model
 
@@ -54,7 +54,7 @@ because they process data on their servers and Kinny chooses not to.
 | Fact | A detail about a person, with source and sensitivity |
 | Event | Birthday, anniversary, custom; recurrence |
 | Task | Follow-up, promise, gift, loan |
-| Suggestion | Proposed change waiting for approval |
+| Inbox item | Imported change waiting for approval |
 
 ## Roadmap
 
@@ -62,7 +62,7 @@ because they process data on their servers and Kinny chooses not to.
 |---|---|---|
 | 0 | Interview 10 to 15 target users; prototype capture | People can say what they would replace |
 | 1 | People, notes, dates, reminders, import, export | 20 testers; many still use it after 4 weeks |
-| 2 | Voice, briefs, sync, relationships, calendar | Users pay for sync or AI |
+| 2 | Voice notes, briefs, sync, relationships, calendar | Users pay for sync |
 | 3 | Mail, web, API, household sharing | Demand from phase 2 users |
 
 Suggested success measure: share of users who log something in week 4.
@@ -70,7 +70,7 @@ Suggested success measure: share of users who log something in week 4.
 ## Business model
 
 Free and open source app with every local feature. Paid subscription for hosted encrypted sync
-and bundled AI, priced below Dex's $12/month (for example $4 to $6, to be tested).
+priced below Dex's $12/month (for example $4 to $6, to be tested).
 
 ## Risks
 
