@@ -1,6 +1,6 @@
 # Kinny: feature specification
 
-A Flutter, mobile-first app (Android and iOS) for managing personal and professional relationships.
+A Flutter, mobile-first app (Android and iOS) for being close to the people in your life. Personal relationships come first; professional ones are secondary.
 No AI and no insights or analytics.
 
 **P1** = first release, **P2** = next, **P3** = later.
@@ -11,14 +11,14 @@ Bottom navigation has four tabs and a quick-add button.
 
 | Screen | What it shows |
 |---|---|
-| Today | Dates today and coming up, follow-ups due, people to get back to |
+| Today | Whose day it is, news to ask about, who to reach out to, and a memory |
 | People | Searchable list, filtered by space, circle or tag |
 | Reminders | All upcoming, overdue and snoozed items |
 | More | Circles, import and export, sync, security, settings |
-| Quick add (+) | Note, person, reminder or date, from any tab |
+| Quick add (+) | Moment, note, person, reminder or date, from any tab |
 
-A person's page has a header with call, message and email buttons, then four sections:
-**About** (details), **Timeline** (history), **Dates and tasks**, **Connections** (related people).
+A person's page opens with their photo, how long you have known them, the little things and what to ask next time,
+then call and message buttons. Below are **Story** (moments and notes), **Dates**, **About** and **Their people**.
 
 ## 2. People
 
@@ -41,7 +41,7 @@ A person's page has a header with call, message and email buttons, then four sec
 
 | Feature | Phase | How it works |
 |---|---|---|
-| Spaces | P1 | Personal and Professional. A person can be in both. Switch or view all. |
+| Spaces | P1 | Personal (the default view) and Professional. A person can be in both. |
 | Circles | P1 | Groups such as Family, Close friends, Team, Clients, Mentors. A person can be in several. |
 | Tags | P1 | Free labels such as "climbing" or "Berlin". |
 | Contact rhythm | P1 | "Every 2 weeks", "quarterly" or none. Set on a circle and overridden per person. The shortest circle rhythm applies. |
@@ -49,29 +49,66 @@ A person's page has a header with call, message and email buttons, then four sec
 | Relationships | P2 | Partner, child, parent, sibling, manager, introduced by. Added once, shown on both people. |
 | Households and organisations | P2 | A shared address and dates for a household; a staff list for an organisation. |
 
-## 4. Professional
+## 4. Personal touches
+
+The heart of Kinny. Everything here is written or chosen by you.
+
+### Knowing them
 
 | Feature | Phase | How it works |
 |---|---|---|
-| Work details | P1 | Company, title, department, how and where you met. |
-| Job history | P2 | Changing company keeps the old role with its dates, and can set a "congratulate" reminder. |
-| Meeting notes | P2 | One note linked to all attendees, shown on each timeline. |
-| Action items | P2 | Items from a meeting with an owner and due date. Yours appear on Today. |
-| Introductions | P2 | Record who introduced whom, and introductions you promised. |
-| Event capture | P2 | Name the event once, then add people quickly; each is tagged with it. |
-| Can help with | P2 | Skills you record per person, searchable ("lawyer", "Flutter"). |
-| Projects and opportunities | P3 | A title, status and linked people. No pipeline stages or revenue figures. |
+| Little things | P1 | Their coffee order, favourite sweet, what they cannot stand. Shown at the top of their page. |
+| Next time, ask or tell | P1 | A running list of things to bring up. Offered when you call or message them. |
+| Their news | P1 | "Exam on the 12th", "surgery next week". Kinny reminds you to wish them beforehand and ask how it went after. |
+| How we met | P1 | The story and date of your friendship, with a photo. |
+| Preferences | P2 | Food, allergies, clothing sizes, interests, dislikes. |
+| What makes them feel cared for | P2 | Your note on whether they value calls, visits, gifts or help. |
+| Their people and pets | P2 | Partner, children and pets, with names and birthdays. |
+| Sensitive periods | P1 | Bereavement or illness. Routine nudges pause and a gentle check-in replaces them. |
 
-## 5. Personal
+### Celebrating
 
 | Feature | Phase | How it works |
 |---|---|---|
 | Birthdays and anniversaries | P1 | Year is optional. Age or number of years shows when known. |
-| Custom dates | P1 | One-off or yearly, such as "moved house". Choose how early to be reminded. |
-| Gifts | P2 | Ideas, price, link and occasion. Mark as given, so you do not repeat it. |
-| Preferences | P2 | Food, allergies, clothing sizes, pets, interests, dislikes. |
+| Custom dates | P1 | "First trip together", "moved house". Choose how early to be reminded. |
+| Festivals and greetings | P2 | Choose who you greet for Diwali, Eid, Christmas, New Year or your own occasion, and tick them off. Dates that move each year need a bundled calendar or your entry. |
+| Wish cards | P2 | Make a card from templates with your photo and words, then share it. |
+| Gifts | P2 | Ideas, price, link and occasion. Mark as given, and note how it was received. |
+| Traditions | P2 | "Sunday call with Mum", "yearly trip with college friends". |
+
+### Shared memories
+
+| Feature | Phase | How it works |
+|---|---|---|
+| Moments | P1 | Save a memory with photos, date, place and who was there. |
+| On this day | P2 | Shows a moment from the same date in an earlier year. Can be turned off per person. |
+| Things to do together | P2 | A shared wish list: a film, a restaurant, a trip. Tick off into a moment. |
+| Gratitude notes | P2 | Something you appreciate about them, kept private or sent. |
+| Letters for later | P3 | Write now, get reminded to hand it over on a chosen date. |
+| Keepsake book | P3 | Turn a person's moments into a PDF to print or gift. |
+| In memory | P2 | For someone who has died. Keeps their story, stops birthday nudges, and lets you choose whether to remember the day. |
+
+### Practical
+
+| Feature | Phase | How it works |
+|---|---|---|
 | Lent and borrowed | P2 | Money or items, direction, date and due date, marked when returned. |
-| Sensitive periods | P2 | Mark bereavement or illness with a start and end. Routine nudges pause and a gentle check-in replaces them. |
+| Who is in a city | P2 | Filter by the city on their profile before you travel. No location tracking. |
+
+## 5. Professional (secondary)
+
+The same people, notes and reminders work for colleagues and contacts. Only work details are in the first release.
+
+| Feature | Phase | How it works |
+|---|---|---|
+| Work details | P1 | Company, title, how and where you met. |
+| Meeting notes and action items | P2 | One note linked to all attendees; your actions appear on Today. |
+| Job history | P2 | Changing company keeps the old role, and can remind you to congratulate. |
+| Introductions | P3 | Who introduced whom, and introductions you promised. |
+| Event capture | P3 | Add several people quickly, each tagged with the event. |
+| Can help with | P3 | Skills you record per person, searchable. |
+| Projects | P3 | A title, status and linked people. No sales pipeline. |
 
 ## 6. Memory
 
@@ -125,7 +162,8 @@ A person's page has a header with call, message and email buttons, then four sec
 
 | Feature | Phase | How it works |
 |---|---|---|
-| Onboarding | P1 | Pick spaces, import a few people, set rhythms, turn on notifications. |
+| Onboarding | P1 | Start with the five people closest to you, add their birthdays and one little thing each. |
+| Personal look | P2 | Choose accent colours and a photo or emoji for each person and circle. |
 | Themes and accessibility | P1 | Light and dark, scalable text, screen reader labels. |
 | Settings | P1 | Reminder times, week start, default rhythm, security. |
 | Languages | P2 | Text is kept translatable from P1. |
@@ -133,10 +171,10 @@ A person's page has a header with call, message and email buttons, then four sec
 
 ## 11. Typical flows
 
-1. **After a coffee:** tap +, pick the person, type two lines, add "send the article Friday". Last contact updates.
-2. **At a conference (P2):** start the event, scan cards, add one line each. Set one follow-up for all.
-3. **Birthday:** reminder a week early shows gift ideas; on the day, one tap sends a message.
-4. **Before a meeting (P2):** open the brief from the reminder or calendar entry.
+1. **After a coffee:** tap +, add a photo and two lines, note that they have an interview on Friday.
+2. **Friday:** Kinny reminds you to wish them luck, and on Monday to ask how it went.
+3. **Birthday (with P2 gifts):** a week early you see gift ideas; on the day, one tap sends a message.
+4. **A year later (P2):** "On this day" brings the coffee photo back.
 
 ## 12. Technical design
 
@@ -155,10 +193,10 @@ biometrics, share menu and widgets. Widgets need native code on each platform.
 | group | id, kind (space, circle, tag, household, organisation), name, rhythm |
 | membership | person_id, group_id |
 | relationship | from_person, to_person, type |
-| interaction | id, type, happened_at, body, sensitive |
+| interaction | id, type (call, message, meeting, note, moment), happened_at, place, body, sensitive |
 | participant | interaction_id, person_id |
 | important_date | person_id, label, day, month, year, repeats, remind_before |
-| task | id, kind (reminder, action, promise, loan), person_id, due_at, recurrence, done_at |
+| task | id, kind (reminder, news, ask_next, promise, loan, action), person_id, due_at, recurrence, done_at |
 | gift, fact, work_history, custom_field, attachment | linked to a person or interaction |
 
 Every row has a UUID, created_at and updated_at, so sync can be added without migration.
@@ -181,7 +219,7 @@ Every row has a UUID, created_at and updated_at, so sync can be added without mi
 1. Project setup, encrypted database, app lock.
 2. People: add, edit, list, search, archive, delete.
 3. Spaces, circles, tags, custom fields.
-4. Notes, timeline, attachments.
-5. Dates, reminders, notifications, Today.
+4. Notes, moments, timeline, little things, how we met.
+5. Dates, news, next-time list, sensitive periods, reminders, Today.
 6. Import, merge, export, backup.
 7. Share menu, widget, onboarding, polish.

@@ -6,7 +6,7 @@ See [research.md](research.md) for the market analysis behind this.
 
 **Kinny remembers the people in your life. It works offline, the data is yours, and adding to it takes seconds.**
 
-For managing personal and professional relationships: family, friends, colleagues, clients and contacts.
+For being close to family and friends. Colleagues and contacts are supported, but secondary.
 It is not a sales CRM: no sales pipeline or deal forecasting.
 
 ## Principles
@@ -61,9 +61,9 @@ because they process data on their servers and Kinny chooses not to.
 | Phase | Goal | Exit test |
 |---|---|---|
 | 0 | Interview 10 to 15 target users; prototype capture | People can say what they would replace |
-| 1 | People, notes, dates, reminders, import, export | 20 testers; many still use it after 4 weeks |
-| 2 | Voice notes, briefs, sync, relationships, calendar | Users pay for sync |
-| 3 | Mail, web, API, household sharing | Demand from phase 2 users |
+| 1 | People, moments, little things, their news, dates, reminders, import, export | 20 testers; many still use it after 4 weeks |
+| 2 | Voice notes, gifts, festivals, memories, sync, relationships | Users pay for sync |
+| 3 | Keepsake book, professional extras, mail, web, API, household sharing | Demand from phase 2 users |
 
 Suggested success measure: share of users who log something in week 4.
 
