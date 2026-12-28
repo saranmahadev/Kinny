@@ -133,18 +133,7 @@ The same people, notes and reminders work for colleagues and contacts. Only work
 | One-tap contact | P1 | Opens the phone, SMS, WhatsApp or mail app. On return Kinny asks whether to log it. |
 | Brief before a meeting | P2 | One screen with last contact, last notes, open promises and key facts. Built from your records. |
 
-## 8. Connections
-
-| Feature | Phase | How it works and limits |
-|---|---|---|
-| Calendar | P2 | Reads the device calendar. You confirm which events to log. |
-| LinkedIn | P2 | Import the connections file from your own LinkedIn data export. No live sync, and many emails are blank. |
-| Gmail and Outlook | P3 | Fetched and matched on the device; you choose what to log. Google's verification is still required. |
-| WhatsApp | P3 | Import a chat you exported yourself. There is no live connection. |
-| Contact sync (CardDAV) | P3 | Two-way sync of contact details only. Notes are never sent. |
-| API and MCP server | P3 | Lets your own tools read and write. Needs a design that respects the encryption, likely a local or self-run bridge. |
-
-## 9. Privacy and data
+## 8. Privacy and data
 
 | Feature | Phase | How it works |
 |---|---|---|
@@ -158,7 +147,7 @@ The same people, notes and reminders work for colleagues and contacts. Only work
 | Sync | P2 | Optional account. Data is encrypted before it leaves the device. A recovery code is shown once; without it and your devices, data cannot be recovered. |
 | Shared space | P3 | Invite a partner or small team to chosen people or circles. Private notes are never shared. |
 
-## 10. App basics
+## 9. App basics
 
 | Feature | Phase | How it works |
 |---|---|---|
@@ -169,14 +158,14 @@ The same people, notes and reminders work for colleagues and contacts. Only work
 | Languages | P2 | Text is kept translatable from P1. |
 | Web and desktop | P3 | Same Flutter code with adapted layouts; some phone features will not exist there. |
 
-## 11. Typical flows
+## 10. Typical flows
 
 1. **After a coffee:** tap +, add a photo and two lines, note that they have an interview on Friday.
 2. **Friday:** Kinny reminds you to wish them luck, and on Monday to ask how it went.
 3. **Birthday (with P2 gifts):** a week early you see gift ideas; on the day, one tap sends a message.
 4. **A year later (P2):** "On this day" brings the coffee photo back.
 
-## 12. Technical design
+## 11. Technical design
 
 **Stack:** Flutter and Dart; Drift over encrypted SQLite with full-text search; Riverpod for state;
 go_router for navigation. Plugins or platform channels for contacts, notifications, secure storage,
@@ -214,7 +203,7 @@ Every row has a UUID, created_at and updated_at, so sync can be added without mi
 - Kinny cannot detect that a call or message happened, so it asks.
 - iOS limits how many notifications can be scheduled ahead, so Kinny schedules the nearest ones and refreshes.
 
-## 13. Build order for P1
+## 12. Build order for P1
 
 1. Project setup, encrypted database, app lock.
 2. People: add, edit, list, search, archive, delete.
